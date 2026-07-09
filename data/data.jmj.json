@@ -426,7 +426,9 @@
   },
   {
     "title": "Tech / Utility",
-    "bkmrks": [
+    "bkmrks": [{
+        "url": "it-tools.tech", "note": "generators, converters etc"
+      },
       {
         "url": "jsonformatter.org"
       },
